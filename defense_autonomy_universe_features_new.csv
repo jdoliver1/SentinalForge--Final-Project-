@@ -1,0 +1,49 @@
+ticker,cik,exchange,company_name,exposure_tier,primary_domain,last_10k_filing_date,program_index,program_name,total_company_programs,disclosed_autonomy_revenue_usd,revenue_per_program_est_usd,generated_at_utc,program_share_of_portfolio,has_disclosed_autonomy_rev,has_verified_10k_date
+AVAV,0001368622,NASDAQ,"AeroVironment, Inc.",1,Small UAS / Loitering Munitions,2026-06-29,1,Switchblade 300/600,5,,,2026-12-03T22:54:53.067590+00:00,0.2,0,1
+AVAV,0001368622,NASDAQ,"AeroVironment, Inc.",1,Small UAS / Loitering Munitions,2026-06-29,2,Jump 20,5,,,2026-12-03T22:54:53.067590+00:00,0.2,0,1
+AVAV,0001368622,NASDAQ,"AeroVironment, Inc.",1,Small UAS / Loitering Munitions,2026-06-29,3,Puma,5,,,2026-12-03T22:54:53.067590+00:00,0.2,0,1
+AVAV,0001368622,NASDAQ,"AeroVironment, Inc.",1,Small UAS / Loitering Munitions,2026-06-29,4,P550,5,,,2026-12-03T22:54:53.067590+00:00,0.2,0,1
+AVAV,0001368622,NASDAQ,"AeroVironment, Inc.",1,Small UAS / Loitering Munitions,2026-06-29,5,Titan C-UAS,5,,,2026-12-03T22:54:53.067590+00:00,0.2,0,1
+BA,0000012927,NYSE,The Boeing Company,2,Naval UAS / CCA / XLUUV,2026-01-30,1,MQ-25 Stingray,4,,,2026-12-03T22:54:53.067590+00:00,0.25,0,1
+BA,0000012927,NYSE,The Boeing Company,2,Naval UAS / CCA / XLUUV,2026-01-30,2,MQ-28 Ghost Bat,4,,,2026-12-03T22:54:53.067590+00:00,0.25,0,1
+BA,0000012927,NYSE,The Boeing Company,2,Naval UAS / CCA / XLUUV,2026-01-30,3,Orca XLUUV,4,,,2026-12-03T22:54:53.067590+00:00,0.25,0,1
+BA,0000012927,NYSE,The Boeing Company,2,Naval UAS / CCA / XLUUV,2026-01-30,4,Insitu ScanEagle,4,,,2026-12-03T22:54:53.067590+00:00,0.25,0,1
+GD,0000040533,NYSE,General Dynamics Corporation,2,Maritime UUV / Unmanned Ground,2026-01-30,1,Bluefin UUV,4,,,2026-12-03T22:54:53.067590+00:00,0.25,0,1
+GD,0000040533,NYSE,General Dynamics Corporation,2,Maritime UUV / Unmanned Ground,2026-01-30,2,Knifefish UUV,4,,,2026-12-03T22:54:53.067590+00:00,0.25,0,1
+GD,0000040533,NYSE,General Dynamics Corporation,2,Maritime UUV / Unmanned Ground,2026-01-30,3,MUTT UGV,4,,,2026-12-03T22:54:53.067590+00:00,0.25,0,1
+GD,0000040533,NYSE,General Dynamics Corporation,2,Maritime UUV / Unmanned Ground,2026-01-30,4,AI C5ISR,4,,,2026-12-03T22:54:53.067590+00:00,0.25,0,1
+HII,0001501585,NYSE,"Huntington Ingalls Industries, Inc.",2,Undersea & Surface Autonomy,2026-02-05,1,REMUS UUV,3,,,2026-12-03T22:54:53.067590+00:00,0.3333333333333333,0,1
+HII,0001501585,NYSE,"Huntington Ingalls Industries, Inc.",2,Undersea & Surface Autonomy,2026-02-05,2,Odyssey Autonomy Suite,3,,,2026-12-03T22:54:53.067590+00:00,0.3333333333333333,0,1
+HII,0001501585,NYSE,"Huntington Ingalls Industries, Inc.",2,Undersea & Surface Autonomy,2026-02-05,3,Unmanned Surface Vessels,3,,,2026-12-03T22:54:53.067590+00:00,0.3333333333333333,0,1
+KTOS,0001069258,NASDAQ,"Kratos Defense & Security Solutions, Inc.",1,Tactical Unmanned / Loyal Wingman,2026-02-23,1,XQ-58A Valkyrie,4,292000000.0,73000000.0,2026-12-03T22:54:53.067590+00:00,0.25,1,1
+KTOS,0001069258,NASDAQ,"Kratos Defense & Security Solutions, Inc.",1,Tactical Unmanned / Loyal Wingman,2026-02-23,2,UTAP-22 Mako,4,292000000.0,73000000.0,2026-12-03T22:54:53.067590+00:00,0.25,1,1
+KTOS,0001069258,NASDAQ,"Kratos Defense & Security Solutions, Inc.",1,Tactical Unmanned / Loyal Wingman,2026-02-23,3,Air Wolf,4,292000000.0,73000000.0,2026-12-03T22:54:53.067590+00:00,0.25,1,1
+KTOS,0001069258,NASDAQ,"Kratos Defense & Security Solutions, Inc.",1,Tactical Unmanned / Loyal Wingman,2026-02-23,4,BQM-177A,4,292000000.0,73000000.0,2026-12-03T22:54:53.067590+00:00,0.25,1,1
+LHX,0000202058,NYSE,"L3Harris Technologies, Inc.",2,Maritime Autonomy / Launched Effects,2026-02-12,1,Iver UUV,3,,,2026-12-03T22:54:53.067590+00:00,0.3333333333333333,0,1
+LHX,0000202058,NYSE,"L3Harris Technologies, Inc.",2,Maritime Autonomy / Launched Effects,2026-02-12,2,Autonomous Surface Vessels,3,,,2026-12-03T22:54:53.067590+00:00,0.3333333333333333,0,1
+LHX,0000202058,NYSE,"L3Harris Technologies, Inc.",2,Maritime Autonomy / Launched Effects,2026-02-12,3,Red Wolf Launched Effects,3,,,2026-12-03T22:54:53.067590+00:00,0.3333333333333333,0,1
+LMT,0000936468,NYSE,Lockheed Martin Corporation,2,Multi-Domain / CCA / Autonomy,2026-01-29,1,Sikorsky MATRIX,4,,,2026-12-03T22:54:53.067590+00:00,0.25,0,1
+LMT,0000936468,NYSE,Lockheed Martin Corporation,2,Multi-Domain / CCA / Autonomy,2026-01-29,2,Project Carrera CCA,4,,,2026-12-03T22:54:53.067590+00:00,0.25,0,1
+LMT,0000936468,NYSE,Lockheed Martin Corporation,2,Multi-Domain / CCA / Autonomy,2026-01-29,3,Indago UAS,4,,,2026-12-03T22:54:53.067590+00:00,0.25,0,1
+LMT,0000936468,NYSE,Lockheed Martin Corporation,2,Multi-Domain / CCA / Autonomy,2026-01-29,4,AI C6ISR,4,,,2026-12-03T22:54:53.067590+00:00,0.25,0,1
+NOC,0001133421,NYSE,Northrop Grumman Corporation,2,HALE UAS / CCA / Undersea,2026-01-27,1,RQ-4 Global Hawk,4,,,2026-12-03T22:54:53.067590+00:00,0.25,0,1
+NOC,0001133421,NYSE,Northrop Grumman Corporation,2,HALE UAS / CCA / Undersea,2026-01-27,2,MQ-4C Triton,4,,,2026-12-03T22:54:53.067590+00:00,0.25,0,1
+NOC,0001133421,NYSE,Northrop Grumman Corporation,2,HALE UAS / CCA / Undersea,2026-01-27,3,Manta Ray UUV,4,,,2026-12-03T22:54:53.067590+00:00,0.25,0,1
+NOC,0001133421,NYSE,Northrop Grumman Corporation,2,HALE UAS / CCA / Undersea,2026-01-27,4,Beacon Autonomy,4,,,2026-12-03T22:54:53.067590+00:00,0.25,0,1
+ONDS,0001646188,NASDAQ,Ondas Holdings Inc.,1,Autonomous Drones / Counter-UAS,2026-03-30,1,Optimus UAS,2,49700000.0,24850000.0,2026-12-03T22:54:53.067590+00:00,0.5,1,1
+ONDS,0001646188,NASDAQ,Ondas Holdings Inc.,1,Autonomous Drones / Counter-UAS,2026-03-30,2,Iron Drone Raider,2,49700000.0,24850000.0,2026-12-03T22:54:53.067590+00:00,0.5,1,1
+PLTR,0001321655,NASDAQ,Palantir Technologies Inc.,1,Defense AI / Targeting & C2 Software,2026-02-17,1,Maven Smart System,3,,,2026-12-03T22:54:53.067590+00:00,0.3333333333333333,0,1
+PLTR,0001321655,NASDAQ,Palantir Technologies Inc.,1,Defense AI / Targeting & C2 Software,2026-02-17,2,AIP for Defense,3,,,2026-12-03T22:54:53.067590+00:00,0.3333333333333333,0,1
+PLTR,0001321655,NASDAQ,Palantir Technologies Inc.,1,Defense AI / Targeting & C2 Software,2026-02-17,3,TITAN,3,,,2026-12-03T22:54:53.067590+00:00,0.3333333333333333,0,1
+RCAT,0000748268,NASDAQ,"Red Cat Holdings, Inc.",1,Small Tactical ISR & FPV UAS,2026-03-19,1,Black Widow SRR,3,40700000.0,13566666.666666666,2026-12-03T22:54:53.067590+00:00,0.3333333333333333,1,1
+RCAT,0000748268,NASDAQ,"Red Cat Holdings, Inc.",1,Small Tactical ISR & FPV UAS,2026-03-19,2,Edge 130 Blue,3,40700000.0,13566666.666666666,2026-12-03T22:54:53.067590+00:00,0.3333333333333333,1,1
+RCAT,0000748268,NASDAQ,"Red Cat Holdings, Inc.",1,Small Tactical ISR & FPV UAS,2026-03-19,3,FANG FPV,3,40700000.0,13566666.666666666,2026-12-03T22:54:53.067590+00:00,0.3333333333333333,1,1
+RTX,0000101829,NYSE,RTX Corporation,2,Loitering Munitions / Mission Autonomy,2026-02-06,1,Coyote UAS,3,,,2026-12-03T22:54:53.067590+00:00,0.3333333333333333,0,1
+RTX,0000101829,NYSE,RTX Corporation,2,Loitering Munitions / Mission Autonomy,2026-02-06,2,CCA Mission Systems,3,,,2026-12-03T22:54:53.067590+00:00,0.3333333333333333,0,1
+RTX,0000101829,NYSE,RTX Corporation,2,Loitering Munitions / Mission Autonomy,2026-02-06,3,AI Sensor Fusion,3,,,2026-12-03T22:54:53.067590+00:00,0.3333333333333333,0,1
+TDY,0001094285,NYSE,Teledyne Technologies Incorporated,2,Nano-UAS / Marine UUV / ISR Sensors,2026-02-20,1,Black Hornet PRS,3,,,2026-12-03T22:54:53.067590+00:00,0.3333333333333333,0,1
+TDY,0001094285,NYSE,Teledyne Technologies Incorporated,2,Nano-UAS / Marine UUV / ISR Sensors,2026-02-20,2,Slocum Glider,3,,,2026-12-03T22:54:53.067590+00:00,0.3333333333333333,0,1
+TDY,0001094285,NYSE,Teledyne Technologies Incorporated,2,Nano-UAS / Marine UUV / ISR Sensors,2026-02-20,3,Gavia UUV,3,,,2026-12-03T22:54:53.067590+00:00,0.3333333333333333,0,1
+TXT,0000217346,NYSE,Textron Inc.,2,Tactical UAS / Unmanned Ground & Surface,2026-02-11,1,Aerosonde UAS,3,,,2026-12-03T22:54:53.067590+00:00,0.3333333333333333,0,1
+TXT,0000217346,NYSE,Textron Inc.,2,Tactical UAS / Unmanned Ground & Surface,2026-02-11,2,Ripsaw M5,3,,,2026-12-03T22:54:53.067590+00:00,0.3333333333333333,0,1
+TXT,0000217346,NYSE,Textron Inc.,2,Tactical UAS / Unmanned Ground & Surface,2026-02-11,3,CUSV,3,,,2026-12-03T22:54:53.067590+00:00,0.3333333333333333,0,1
